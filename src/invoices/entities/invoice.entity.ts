@@ -104,6 +104,10 @@ export class Invoice {
   @Column({ nullable: true })
   templateType: string;
 
+  // Moneda / Divisa
+  @Column({ nullable: true, default: 'Bs' })
+  currency: string;
+
   // Fecha de creación
   @CreateDateColumn()
   createdAt: Date;

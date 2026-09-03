@@ -90,6 +90,15 @@ export class InvoicesService {
     return invoice;
   }
 
+  // Eliminar factura por ID verificando propiedad o rol admin
+  async remove(id: number, userId: number, isAdmin: boolean = false): Promise<void> {
+    const invoice = isAdmin
+      ? await this.findOne(id)
+      : await this.findOneByUser(id, userId);
+
+    await this.invoiceRepository.remove(invoice);
+  }
+
   // Estadísticas para admin
   async getStats(): Promise<any> {
     const totalInvoices = await this.invoiceRepository.count();
