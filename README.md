@@ -2,10 +2,13 @@
 
 API REST para la plataforma de emision y gestion de cotizaciones y facturas FacturaPro.
 
-## Repositorios del Proyecto
+## Repositorios y Enlaces
 
 - Repositorio Backend: https://github.com/Jorgito-cc/facturapro-api.git
 - Repositorio Frontend: https://github.com/Jorgito-cc/facturapro-client.git
+- Demostracion del Frontend (Netlify): https://factura-fact.netlify.app/
+
+Nota sobre el entorno: El frontend se encuentra desplegado en Netlify como demostracion interactiva de la interfaz. La API Backend se ejecuta en entorno local junto con la base de datos PostgreSQL para procesar la autenticacion JWT y la persistencia de datos.
 
 ## Tecnologias Utilizadas
 
